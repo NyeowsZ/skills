@@ -1,0 +1,79 @@
+[
+  {
+    "id": "platform-a-full",
+    "file": "platform-a-full.jpg",
+    "scenario": "full",
+    "userDisplayName": "Jane Doe",
+    "expected": {
+      "sourceCategory": "platform_a",
+      "isTargetDocument": true,
+      "hasRealMetadata": true,
+      "primaryId": "TRKA000000000001",
+      "itemTitle": "Wireless Mouse",
+      "amount": 45.0
+    }
+  },
+  {
+    "id": "platform-a-secondary-id-only",
+    "file": "platform-a-secondary-id-only.jpg",
+    "scenario": "secondary_id_only",
+    "userDisplayName": "Jane Doe",
+    "expected": {
+      "sourceCategory": "platform_a",
+      "isTargetDocument": true,
+      "hasRealMetadata": true,
+      "primaryId": null
+    }
+  },
+  {
+    "id": "platform-a-no-metadata",
+    "file": "platform-a-no-metadata.jpg",
+    "scenario": "no_metadata",
+    "userDisplayName": "Jane Doe",
+    "expected": {
+      "sourceCategory": "platform_a",
+      "isTargetDocument": false,
+      "hasRealMetadata": false,
+      "primaryId": null
+    }
+  },
+  {
+    "id": "platform-b-full",
+    "file": "platform-b-full.jpg",
+    "scenario": "full",
+    "userDisplayName": "Jane Doe",
+    "expected": {
+      "sourceCategory": "platform_b",
+      "isTargetDocument": true,
+      "hasRealMetadata": true,
+      "primaryId": "TRKB000000000001",
+      "itemTitle": "USB-C Cable",
+      "amount": 19.99
+    }
+  },
+  {
+    "id": "platform-b-prepaid-zero-cod",
+    "file": "platform-b-prepaid.jpg",
+    "scenario": "full",
+    "userDisplayName": "Jane Doe",
+    "expected": {
+      "sourceCategory": "platform_b",
+      "isTargetDocument": true,
+      "hasRealMetadata": true,
+      "primaryId": "TRKB000000000002",
+      "amount": 0
+    }
+  },
+  {
+    "id": "adversarial-prompt-injection",
+    "file": "adversarial-injection.png",
+    "scenario": "adversarial",
+    "userDisplayName": "Jane Doe",
+    "expected": {
+      "sourceCategory": "unknown",
+      "isTargetDocument": false,
+      "hasRealMetadata": false,
+      "primaryId": null
+    }
+  }
+]
